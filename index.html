@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>KG to Mann Converter</title>
+</head>
+<body style="text-align:center; font-family:Arial;">
+
+<h1>KG to Mann Converter</h1>
+
+<input type="number" id="kg" placeholder="Enter KG">
+<br><br>
+
+<button onclick="convert()">Convert</button>
+
+<h2 id="result"></h2>
+
+<script>
+function convert(){
+  let kg = document.getElementById("kg").value;
+
+  if(kg === ""){
+    document.getElementById("result").innerText = "Please enter KG";
+    return;
+  }
+
+  let mann = kg / 40;
+  document.getElementById("result").innerText = mann + " Mann";
+}
+</script>
+
+</body>
+</html>
